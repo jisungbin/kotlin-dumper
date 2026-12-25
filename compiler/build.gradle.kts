@@ -1,5 +1,5 @@
 plugins {
-  kotlin("jvm") version "2.2.20"
+  kotlin("jvm") version "2.5.20-Beta1"
   id("com.vanniktech.maven.publish") version "0.34.0"
 }
 
@@ -15,7 +15,7 @@ mavenPublishing {
 }
 
 dependencies {
-  compileOnly(kotlin("stdlib", version = "2.2.20"))
-  compileOnly(kotlin("compiler-embeddable", version = "2.2.20"))
-  compileOnly(kotlin("compose-compiler-plugin-embeddable", version = "2.2.20")) // because("IrElement.dumpSrc()")
+  compileOnly(kotlin("stdlib", version = "2.5.0"))
+  compileOnly(kotlin("compiler-embeddable", version = "2.5.0"))
+  compileOnly(kotlin("compose-compiler-plugin-embeddable", version = "2.5.0")) // because("IrElement.dumpSrc()")
 }
